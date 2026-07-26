@@ -41,3 +41,7 @@
 
 /app/assets/builds/*
 !/app/assets/builds/.keep
+
+# Local-only build journal (kept on disk, not published)
+notes.md
+docs/notes-archive/

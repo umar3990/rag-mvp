@@ -87,7 +87,3 @@ CI is deliberately disabled for now — solo project, no second reviewer benefit
 - `docs/decisions/` — numbered ADRs for every non-trivial decision (pgvector vs. a standalone vector DB, the pivot to a support-agent pipeline, the Solid Queue deferral, and others)
 - `docs/webhook-contract.md` — full inbound/outbound contract between Rails and n8n: auth, payload shape, idempotency, response codes
 - `notes.md` — running build log, including real bugs caught along the way (e.g. a nested-`<form>` HTML bug that every controller test passed but no browser ever would have)
-
-## Built with AI pair-programming
-
-Built session by session with Claude under a documented working agreement (`CLAUDE.md`): concepts explained before code gets written, non-trivial decisions recorded as ADRs, progress tracked across sessions. The goal was shipping this end to end *and* actually understanding every piece — not accepting generated code unreviewed.

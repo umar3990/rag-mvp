@@ -1,9 +1,9 @@
-# Learning Log
+# Architecture Notes
 
-This file is for *understanding*, not resuming — `notes.md` is the terse
-checkpoint log; this is the teaching version. Each section walks through
-what we built, why, and how the actual code works, with real snippets
-from this repo. Read alongside the files it references.
+Design rationale, not a changelog — `notes.md` is the terse checkpoint
+log; this is the detailed version. Each section walks through what got
+built, why, and how the actual code works, with real snippets from this
+repo. Read alongside the files it references.
 
 ---
 
@@ -174,10 +174,9 @@ the compiled, *linked* stylesheet is what turns them into actual style.
 
 ---
 
-## Concepts worth a YouTube video before Phase 3
+## Ahead in Phase 3
 
-Phase 3 (document upload → chunking → embeddings → vector search) will
-introduce: Active Storage (file uploads), background jobs (Solid Queue),
-what an embedding actually is, and cosine similarity. Good subjects to
-look up before we get there — see the recap message from earlier in this
-project for search terms.
+Phase 3 (document upload → chunking → embeddings → vector search)
+introduces: Active Storage (file uploads), background jobs (Solid Queue),
+embeddings, and cosine similarity — covered in this file once built, same
+as the phases above.
