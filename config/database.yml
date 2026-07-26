@@ -75,6 +75,14 @@ test:
 # Read https://guides.rubyonrails.org/configuring.html#configuring-a-database
 # for a full overview on how database connection configuration can be specified.
 #
+# NOTE: if a DATABASE_URL env var is present at runtime, Rails uses it for
+# the `primary` connection instead of the explicit database/username/
+# password below, regardless of environment - confirmed empirically while
+# debugging a dev/test isolation bug (see notes.md). Render auto-injects
+# DATABASE_URL when a Postgres instance is linked to a service, so in
+# practice that's what actually governs this in production, not the
+# fields below - make sure the right Postgres instance is linked, not
+# this file, if the app is ever pointed at the wrong database.
 production:
   primary: &primary_production
     <<: *default
