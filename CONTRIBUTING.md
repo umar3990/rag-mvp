@@ -1,6 +1,6 @@
 # Contributing
 
-Solo learning project, but run like a small team's repo: `main` is always
+Solo project, run like a small team's repo: `main` is always
 deployable, all changes land via pull request, no direct pushes to `main`.
 
 ## Branch naming

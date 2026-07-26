@@ -54,29 +54,27 @@ human-approval step before anything gets sent. Everything from the
 original RAG plan (chunking, embeddings, vector search, source citations)
 is still built, in the same order — it just isn't the final UI.
 
-Two things matter equally: shipping this end to end, and the person
-building it (a Ruby/Rails dev learning AI engineering, currently job
-hunting) actually understanding every piece, not just accepting generated
-code.
+Two things matter equally: shipping this end to end, and doing it with
+sound engineering rationale behind every piece, not just working code.
 
 ## Working agreement
 
-- **Concept before code.** Before building something that introduces a new
-  concept (embeddings, chunking strategy, vector search, tool-calling vs.
-  single-shot RAG, idempotent webhooks, human-in-the-loop approval,
-  background job design), explain the concept in plain terms first, discuss
-  it, *then* build it. Implementation without the concept landing first is
-  a miss, even if the code works.
-- Before applying non-trivial generated code, explain what it does, line by
-  line if it's not obvious.
+- **Rationale before implementation.** Before building something that
+  introduces a new architectural concept (embeddings, chunking strategy,
+  vector search, tool-calling vs. single-shot RAG, idempotent webhooks,
+  human-in-the-loop approval, background job design), the design gets
+  discussed and the tradeoffs decided *before* writing it. Implementation
+  without a settled rationale is a miss, even if the code works.
+- Non-trivial code changes get explained/reviewed line by line before
+  merging if the reasoning isn't obvious from the diff.
 - At the end of each session, update the progress tracker below and append
   a short entry to `notes.md` in the repo root: what got built, why, and
   any tradeoff decided.
 - Record any non-obvious technical decision as a numbered ADR in
   `docs/decisions/` (see `CONTRIBUTING.md`) — pgvector choice and this
   plan pivot already have one each.
-- If asked "what would break if X were removed," answer honestly — this is
-  a comprehension check, not just execution.
+- Document failure modes as part of design rationale — what breaks if a
+  given piece is removed, and why that's acceptable or not.
 - Changes land via PR per `CONTRIBUTING.md` (branch protection is on for
   `main` — no direct pushes).
 
