@@ -45,3 +45,4 @@
 # Local-only build journal (kept on disk, not published)
 notes.md
 docs/notes-archive/
+/SESSION_NOTES.md
